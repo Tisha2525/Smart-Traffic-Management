@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Smart Traffic Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>🚦 AI Smart Traffic Management System</h1>
+
+        <p>Intelligent Traffic Signal Optimization using YOLOv8</p>
+
+    </header>
+
+
+    <!-- Upload Section -->
+
+    <section class="upload-box">
+
+        <h2>Upload Traffic Image</h2>
+
+        <input type="file" id="imageInput">
+
+        <button id="analyzeBtn">
+
+            Analyze Traffic
+
+        </button>
+
+    </section>
+
+
+
+    <!-- Images -->
+
+    <section class="image-section">
+
+        <div class="image-card">
+
+            <h3>Original Image</h3>
+
+            <img id="originalImage">
+
+        </div>
+
+        <div class="image-card">
+
+            <h3>Detected Image</h3>
+
+            <img id="resultImage">
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Lane Results -->
+
+    <section>
+
+        <h2 class="title">
+
+            Lane Traffic Result
+
+        </h2>
+
+        <div class="lane-container">
+
+            <div class="lane-card" id="lane1">
+
+                <h3>Lane 1</h3>
+
+                <p>Vehicles : -</p>
+
+                <p>Signal : -</p>
+
+            </div>
+
+            <div class="lane-card" id="lane2">
+
+                <h3>Lane 2</h3>
+
+                <p>Vehicles : -</p>
+
+                <p>Signal : -</p>
+
+            </div>
+
+            <div class="lane-card" id="lane3">
+
+                <h3>Lane 3</h3>
+
+                <p>Vehicles : -</p>
+
+                <p>Signal : -</p>
+
+            </div>
+
+            <div class="lane-card" id="lane4">
+
+                <h3>Lane 4</h3>
+
+                <p>Vehicles : -</p>
+
+                <p>Signal : -</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Statistics -->
+
+    <section>
+
+        <h2 class="title">
+
+            Statistics
+
+        </h2>
+
+        <div class="stats-container">
+
+            <div class="stat-card">
+
+                <h3>Total Images</h3>
+
+                <h2 id="totalImages">0</h2>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>Total Vehicles</h3>
+
+                <h2 id="totalVehicles">0</h2>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>Average Vehicles</h3>
+
+                <h2 id="averageVehicles">0</h2>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h3>Highest Traffic</h3>
+
+                <h2 id="highestTraffic">0</h2>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- History -->
+
+    <section>
+
+        <h2 class="title">
+
+            Prediction History
+
+        </h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Image</th>
+
+                    <th>Total Vehicles</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="historyTable">
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
